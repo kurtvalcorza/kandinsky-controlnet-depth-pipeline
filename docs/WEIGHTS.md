@@ -69,7 +69,7 @@ sibling pipeline, so the MoVQ is the same autoencoder.
 
 - Upstream: `Intel/dpt-large`, revision `bc15f29aa3a80d532f2ed650b5e16ac48d8958f9`, **Apache-2.0**.
 - Why this model: the upstream ControlNet-depth model card builds its hint with `transformers`'
-  `pipeline("depth-estimation")` and no model id. In `transformers` 5.17.0 (the pinned version) that task's default is
+  `pipeline("depth-estimation")` and no model id. In `transformers` 5.20.2 (the pinned version) that task's default is
   `("Intel/dpt-large", "bc15f29")`, recorded in `src/transformers/pipelines/__init__.py` (`SUPPORTED_TASKS`). This
   package pins the same model and loads it explicitly by id and revision through `AutoModelForDepthEstimation`; it
   never relies on the task default at run time. `Intel/dpt-hybrid-midas` was not used because it ships only `.bin`.
