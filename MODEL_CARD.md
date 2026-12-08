@@ -208,7 +208,7 @@ The following uses are unacceptable even where the pipeline would work:
 - MoVQ `movq/diffusion_pytorch_model.safetensors` (271,380,364 bytes) SHA-256: `43a5860fea195a7116f2471396c5cc9535fade9b63c4857d8a192ffd924b7002`; this digest is identical to the MoVQ in the pinned `kandinsky-community/kandinsky-2-2-decoder` snapshot
 - Conversion equivalence: the pinned safetensors are bit-identical to the `main` `.bin` weights: a Kaggle CPU run of `tools/verify_conversion.py` on 2026-09-29 found identical key sets, shapes, dtypes and values for all 740 UNet tensors (1,253,429,212 elements) and all 431 MoVQ tensors (67,832,495 elements)
 - Prior: `kandinsky-community/kandinsky-2-2-prior` at `9fc51ad5732afc5d031724219d22e6c42179c5a8`; manifest `weights/kandinsky-2-2-prior/dimer-base-manifest.json`, 14 files, `totalBytes` 10574964619
-- Depth estimator: `Intel/dpt-large` at `bc15f29aa3a80d532f2ed650b5e16ac48d8958f9` (Apache-2.0), the default model of the `transformers` 5.17.0 `depth-estimation` task, loaded explicitly; manifest `weights/dpt-large/dimer-base-manifest.json`, 4 files, `totalBytes` 1367465032
+- Depth estimator: `Intel/dpt-large` at `bc15f29aa3a80d532f2ed650b5e16ac48d8958f9` (Apache-2.0), the default model of the `transformers` 5.20.2 `depth-estimation` task, loaded explicitly; manifest `weights/dpt-large/dimer-base-manifest.json`, 4 files, `totalBytes` 1367465032
 - Scorer (evaluation only): `laion/CLIP-ViT-B-32-laion2B-s34B-b79K` at `1a25a446712ba5ee05982a381eed697ef9b435cf` (MIT); manifest `weights/clip-vit-b-32-laion2b/dimer-base-manifest.json`, 9 files, `totalBytes` 608782299
 
 ## Input/output contract

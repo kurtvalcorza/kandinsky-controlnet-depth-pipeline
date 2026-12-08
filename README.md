@@ -17,11 +17,11 @@ Card Specification 1.2, and a standalone, guided `E2E` tutorial at DIMER Noteboo
   (`4ecd717e8c9086cf4a16ca28b64894f70a42cd08`) ships only pickled `.bin` weights, which this package never loads.
   The conversion is bit-identical to `main` (checked by `tools/verify_conversion.py`; see `docs/WEIGHTS.md`).
 - Prior: `kandinsky-community/kandinsky-2-2-prior` at `9fc51ad5732afc5d031724219d22e6c42179c5a8`
-- Depth estimator: `Intel/dpt-large` at `bc15f29aa3a80d532f2ed650b5e16ac48d8958f9`, the `transformers` 5.17.0
+- Depth estimator: `Intel/dpt-large` at `bc15f29aa3a80d532f2ed650b5e16ac48d8958f9`, the `transformers` 5.20.2
   `depth-estimation` default, loaded explicitly by id and revision
 - Scorer: `laion/CLIP-ViT-B-32-laion2B-s34B-b79K` at `1a25a446712ba5ee05982a381eed697ef9b435cf` (evaluation only)
 - Upstream weight licences: **Apache-2.0** for the decoder, prior and depth estimator; MIT for the scorer
-- Runtime: `diffusers==0.40.0` + `transformers==5.17.0` + `peft==0.21.0` + `torch==2.14.0` — every loaded weight file
+- Runtime: `diffusers==0.40.0` + `transformers==5.20.2` + `peft==0.21.0` + `torch==2.14.0` — every loaded weight file
   is safetensors, **nothing is unpickled and no Hub-hosted code is executed**
 - Repository adaptation: **E2E** (bounded LoRA fine-tuning of the UNet attention projections on captioned images whose
   depth hints come from the pinned estimator, with a portable safetensors adapter)

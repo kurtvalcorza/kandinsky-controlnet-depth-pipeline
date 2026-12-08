@@ -107,7 +107,7 @@ need a Linux x86_64 GPU runtime.
    `ACTIVITY_HINT = 'flat'`, `EPOCHS = 4`, `LEARNING_RATE = 1e-4`, `BATCH_SIZE = 1`).
 4. Verify that the Section 2 carrier reports the revision recorded in `metadata.dimer.generated_from`, that the
    isolated environment reports CPython 3.12.12 and the locked versions (`torch 2.14.0`, `diffusers 0.40.0`,
-   `transformers 5.17.0`, `peft 0.21.0`) with `'cuda': True`, and that the kernel's own packages were not changed.
+   `transformers 5.20.2`, `peft 0.21.0`) with `'cuda': True`, and that the kernel's own packages were not changed.
 5. Verify every stage completes, including the two guaranteed checks of the `evaluate` stage (Section 9) and the
    reload-parity check of the `reload` stage (Section 10).
 6. Record the notebook Git blob id, commit, runtime, wall time and the observed metrics below. Record no secrets.
